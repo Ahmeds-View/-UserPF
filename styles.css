@@ -1,0 +1,90 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+head,body {
+  min-height: 100vh;
+  margin: 0;
+  background:radial-gradient( rgb(255, 217, 0), rgb(187, 121, 0));
+  font-family: "Stack Sans Notch", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  margin-bottom: 70px;
+}
+
+h1 {
+  font-size: 150px;
+}
+
+.header-text {
+  font-size: 50px;
+  margin-left:100px;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-container {
+  display: grid;
+  grid-template-rows: 1fr 1fr ;
+  height: 500px;
+  width:750px;
+  border: 2px solid rgb(255, 186, 83);
+  border-radius: 20px;
+  text-align: center;
+  background:radial-gradient( rgb(255, 217, 0), rgb(187, 121, 0));
+  box-shadow:1px 1px 10px 5px rgb(189, 123, 0);
+  color:white;
+}
+
+h2 {
+  margin-top:60px;
+  font-size: 40px;
+}
+  
+
+.card-text {
+  font-size: 22px;
+  width:300px;
+  margin: auto;
+}
+
+.button {
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(rgb(0, 255, 76), rgb(0, 128, 90));
+  border: 3px solid rgb(1, 255, 107);
+  width:410px;
+  height:70px;
+  margin: auto;
+  margin-top:20px;
+  border-radius: 35px;
+}
+
+.button:hover {
+  cursor: pointer;
+  box-shadow: 1px 1px 10px 2px rgb(1, 255, 107) ;
+}
+
+.button:focus {
+  
+}
+
+.button-text {
+  font-size: 50px;
+}
